@@ -34,7 +34,7 @@ jobs:
       - run: npm ci
       - name: Testes do banco (nada vai para produção sem passar)
         run: npm test
-      - uses: supabase/setup-cli@v1
+      - uses: supabase/setup-cli@v3
         with:
           version: 3.4.0
       - name: Conectar ao projeto
